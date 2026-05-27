@@ -1,0 +1,6 @@
+{
+  "name": "AI Study Planner",
+  "description": "Generate personalized study schedules based on exams, strengths, and weaknesses to solve student procrastination.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
